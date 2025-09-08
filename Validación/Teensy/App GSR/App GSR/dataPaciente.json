@@ -1,0 +1,16 @@
+{
+  "Paciente": [
+    {
+      "Nombre": "Juan ",
+      "Edad": "25",
+      "Sexo": "M",
+      "Capacidad Cognitiva": "1",
+      "Prueba": "1",
+      "Notas": "1",
+      "Duracion Test": "20",
+      "MarcaTemp": [],
+      "COM": "5",
+      "Estado": 0
+    }
+  ]
+}

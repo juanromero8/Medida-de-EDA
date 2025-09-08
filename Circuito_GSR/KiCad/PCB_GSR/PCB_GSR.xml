@@ -1,0 +1,719 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="D">
+  <design>
+    <source>C:\Users\Master\OneDrive - UMH\INVESTIGACIÓN\Doctorado\Plantilla\Humedad\GSR\Diseño electrónico\Circuito_GSR\KiCad\PCB_GSR\PCB_GSR.sch</source>
+    <date>13/12/2024 10:13:55</date>
+    <tool>Eeschema (5.1.9)-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>PCB_GSR.sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="IC1">
+      <value>AD8552ARUZ-REEL</value>
+      <footprint>AD8552ARUZ-REEL:SOP65P640X120-8N</footprint>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/AD8551_8552_8554.pdf</datasheet>
+      <fields>
+        <field name="Description">Precision Amplifiers DUAL PRECISION RAIL-RAIL CHOPPER OP AMP</field>
+        <field name="Height">1.2</field>
+        <field name="Manufacturer_Name">Analog Devices</field>
+        <field name="Manufacturer_Part_Number">AD8552ARUZ-REEL</field>
+        <field name="Mouser Part Number">584-AD8552ARUZ-R</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Analog-Devices/AD8552ARUZ-REEL?qs=%2FtpEQrCGXCwB4ZRPz3WiDQ%3D%3D</field>
+      </fields>
+      <libsource lib="AD8552ARUZ-REEL" part="AD8552ARUZ-REEL" description="Precision Amplifiers DUAL PRECISION RAIL-RAIL CHOPPER OP AMP"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66041290</tstamp>
+    </comp>
+    <comp ref="R1">
+      <value>3M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66042393</tstamp>
+    </comp>
+    <comp ref="R3">
+      <value>3M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>660433A0</tstamp>
+    </comp>
+    <comp ref="C1">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66047172</tstamp>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>660499DD</tstamp>
+    </comp>
+    <comp ref="R4">
+      <value>24.9k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6604CAF4</tstamp>
+    </comp>
+    <comp ref="R5">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66050428</tstamp>
+    </comp>
+    <comp ref="C2">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66051403</tstamp>
+    </comp>
+    <comp ref="C3">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66054929</tstamp>
+    </comp>
+    <comp ref="R6">
+      <value>3M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>660558B9</tstamp>
+    </comp>
+    <comp ref="R8">
+      <value>3M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66057384</tstamp>
+    </comp>
+    <comp ref="R7">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66063115</tstamp>
+    </comp>
+    <comp ref="R9">
+      <value>24.9k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66065446</tstamp>
+    </comp>
+    <comp ref="R10">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66066787</tstamp>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66069E88</tstamp>
+    </comp>
+    <comp ref="J1">
+      <value>Electrodos_1</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Connector" part="Conn_01x02_Male" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6606CA52</tstamp>
+    </comp>
+    <comp ref="J2">
+      <value>Electrodos_2</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Connector" part="Conn_01x02_Male" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6606FC15</tstamp>
+    </comp>
+    <comp ref="U1">
+      <value>SeeeduinoXIAO</value>
+      <footprint>Seeeduino XIAO KICAD:Seeeduino XIAO-MOUDLE14P-2.54-21X17.8MM</footprint>
+      <libsource lib="Seeeduino_XIAO" part="SeeeduinoXIAO" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6607A9BB</tstamp>
+    </comp>
+    <comp ref="IC2">
+      <value>AD8552ARUZ-REEL</value>
+      <footprint>AD8552ARUZ-REEL:SOP65P640X120-8N</footprint>
+      <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/AD8551_8552_8554.pdf</datasheet>
+      <fields>
+        <field name="Description">Precision Amplifiers DUAL PRECISION RAIL-RAIL CHOPPER OP AMP</field>
+        <field name="Height">1.2</field>
+        <field name="Manufacturer_Name">Analog Devices</field>
+        <field name="Manufacturer_Part_Number">AD8552ARUZ-REEL</field>
+        <field name="Mouser Part Number">584-AD8552ARUZ-R</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Analog-Devices/AD8552ARUZ-REEL?qs=%2FtpEQrCGXCwB4ZRPz3WiDQ%3D%3D</field>
+      </fields>
+      <libsource lib="AD8552ARUZ-REEL" part="AD8552ARUZ-REEL" description="Precision Amplifiers DUAL PRECISION RAIL-RAIL CHOPPER OP AMP"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D434</tstamp>
+    </comp>
+    <comp ref="R11">
+      <value>3M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D43A</tstamp>
+    </comp>
+    <comp ref="R13">
+      <value>3M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D440</tstamp>
+    </comp>
+    <comp ref="C5">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D44B</tstamp>
+    </comp>
+    <comp ref="R12">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D45E</tstamp>
+    </comp>
+    <comp ref="R14">
+      <value>24.9k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D46B</tstamp>
+    </comp>
+    <comp ref="R15">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D481</tstamp>
+    </comp>
+    <comp ref="C6">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D489</tstamp>
+    </comp>
+    <comp ref="C7">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D499</tstamp>
+    </comp>
+    <comp ref="R16">
+      <value>3M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D49F</tstamp>
+    </comp>
+    <comp ref="R18">
+      <value>3M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D4A5</tstamp>
+    </comp>
+    <comp ref="R17">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D4BC</tstamp>
+    </comp>
+    <comp ref="R19">
+      <value>24.9k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D4CA</tstamp>
+    </comp>
+    <comp ref="R20">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D4D4</tstamp>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6634D4E0</tstamp>
+    </comp>
+    <comp ref="J3">
+      <value>Electrodos_3</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Connector" part="Conn_01x02_Male" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66359727</tstamp>
+    </comp>
+    <comp ref="J4">
+      <value>Electrodos_4</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Connector" part="Conn_01x02_Male" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66359736</tstamp>
+    </comp>
+    <comp ref="S1">
+      <value>1571984-1</value>
+      <footprint>1571984-1:SW_1571984-1</footprint>
+      <fields>
+        <field name="MANUFACTURER">TE Connectivity</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">5.74mm</field>
+        <field name="PARTREV">A2</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+      </fields>
+      <libsource lib="1571984-1" part="1571984-1" description=""/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>6636D2BF</tstamp>
+    </comp>
+    <comp ref="J5">
+      <value>Battery +</value>
+      <footprint>Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Connector" part="Conn_01x01_Female" description="Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66378E4B</tstamp>
+    </comp>
+    <comp ref="J6">
+      <value>Battery -</value>
+      <footprint>Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Connector" part="Conn_01x01_Female" description="Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>66379D6B</tstamp>
+    </comp>
+    <comp ref="D1">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>663B38D6</tstamp>
+    </comp>
+    <comp ref="R21">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>663B4A60</tstamp>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="1571984-1" part="1571984-1">
+      <fields>
+        <field name="Reference">S</field>
+        <field name="Value">1571984-1</field>
+        <field name="Footprint">SW_1571984-1</field>
+        <field name="PARTREV">A2</field>
+        <field name="MANUFACTURER">TE Connectivity</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">5.74mm</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+        <pin num="3" name="~" type="passive"/>
+        <pin num="S1" name="SHIELD" type="passive"/>
+        <pin num="S2" name="SHIELD__1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="AD8552ARUZ-REEL" part="AD8552ARUZ-REEL">
+      <description>Precision Amplifiers DUAL PRECISION RAIL-RAIL CHOPPER OP AMP</description>
+      <docs>https://www.analog.com/media/en/technical-documentation/data-sheets/AD8551_8552_8554.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">AD8552ARUZ-REEL</field>
+        <field name="Footprint">SOP65P640X120-8N</field>
+        <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/AD8551_8552_8554.pdf</field>
+        <field name="Description">Precision Amplifiers DUAL PRECISION RAIL-RAIL CHOPPER OP AMP</field>
+        <field name="Height">1.2</field>
+        <field name="Mouser Part Number">584-AD8552ARUZ-R</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Analog-Devices/AD8552ARUZ-REEL?qs=%2FtpEQrCGXCwB4ZRPz3WiDQ%3D%3D</field>
+        <field name="Manufacturer_Name">Analog Devices</field>
+        <field name="Manufacturer_Part_Number">AD8552ARUZ-REEL</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_A" type="passive"/>
+        <pin num="2" name="-IN_A" type="passive"/>
+        <pin num="3" name="+IN_A" type="passive"/>
+        <pin num="4" name="V-" type="passive"/>
+        <pin num="5" name="+IN_B" type="passive"/>
+        <pin num="6" name="-IN__B" type="passive"/>
+        <pin num="7" name="OUT_B" type="passive"/>
+        <pin num="8" name="V+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x01_Female">
+      <description>Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x01_Female</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Conn_01x02_Male">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02_Male</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Seeeduino_XIAO" part="SeeeduinoXIAO">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SeeeduinoXIAO</field>
+      </fields>
+      <pins>
+        <pin num="1" name="PA02_A0_D0" type="unspc"/>
+        <pin num="2" name="PA4_A1_D1" type="unspc"/>
+        <pin num="3" name="PA10_A2_D2" type="unspc"/>
+        <pin num="4" name="PA11_A3_D3" type="unspc"/>
+        <pin num="5" name="PA8_A4_D4_SDA" type="unspc"/>
+        <pin num="6" name="PA9_A5_D5_SCL" type="unspc"/>
+        <pin num="7" name="PB08_A6_D6_TX" type="unspc"/>
+        <pin num="8" name="PB09_A7_D7_RX" type="unspc"/>
+        <pin num="9" name="PA7_A8_D8_SCK" type="unspc"/>
+        <pin num="10" name="PA5_A9_D9_MISO" type="unspc"/>
+        <pin num="11" name="PA6_A10_D10_MOSI" type="unspc"/>
+        <pin num="12" name="3V3" type="unspc"/>
+        <pin num="13" name="GND" type="unspc"/>
+        <pin num="14" name="5V" type="unspc"/>
+        <pin num="15" name="5V" type="input"/>
+        <pin num="16" name="GND" type="input"/>
+        <pin num="17" name="PA31_SWDIO" type="input"/>
+        <pin num="18" name="PA30_SWCLK" type="input"/>
+        <pin num="19" name="RESET" type="input"/>
+        <pin num="20" name="GND" type="input"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="1571984-1">
+      <uri>C:\Users\Master\OneDrive - UMH\INVESTIGACIÓN\EDA\Placa Calcetín/1571984-1/1571984-1.lib</uri>
+    </library>
+    <library logical="AD8552ARUZ-REEL">
+      <uri>C:\Users\Master\OneDrive - UMH\INVESTIGACIÓN\EDA\Placa Calcetín/LIB_AD8552ARUZ-REEL/AD8552ARUZ-REEL/KiCad/AD8552ARUZ-REEL.lib</uri>
+    </library>
+    <library logical="Connector">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Connector.lib</uri>
+    </library>
+    <library logical="Device">
+      <uri>C:\Program Files\KiCad\share\kicad\library/Device.lib</uri>
+    </library>
+    <library logical="Seeeduino_XIAO">
+      <uri>C:\Users\Master\OneDrive - UMH\INVESTIGACIÓN\EDA\Placa Calcetín/Seeeduino-XIAO-KICAD/Seeeduino XIAO KICAD/Seeeduino XIAO.lib</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3.3V">
+      <node ref="IC2" pin="8"/>
+      <node ref="IC1" pin="8"/>
+      <node ref="U1" pin="12"/>
+    </net>
+    <net code="2" name="/A3">
+      <node ref="R15" pin="1"/>
+      <node ref="U1" pin="4"/>
+      <node ref="C6" pin="2"/>
+    </net>
+    <net code="3" name="GND">
+      <node ref="J4" pin="2"/>
+      <node ref="J3" pin="2"/>
+      <node ref="C3" pin="2"/>
+      <node ref="J6" pin="1"/>
+      <node ref="S1" pin="S1"/>
+      <node ref="D1" pin="1"/>
+      <node ref="C8" pin="1"/>
+      <node ref="U1" pin="16"/>
+      <node ref="U1" pin="13"/>
+      <node ref="C4" pin="1"/>
+      <node ref="J2" pin="2"/>
+      <node ref="J1" pin="2"/>
+      <node ref="C1" pin="2"/>
+      <node ref="R7" pin="2"/>
+      <node ref="C2" pin="1"/>
+      <node ref="IC1" pin="4"/>
+      <node ref="R2" pin="2"/>
+      <node ref="R17" pin="2"/>
+      <node ref="R12" pin="2"/>
+      <node ref="IC2" pin="4"/>
+      <node ref="C5" pin="2"/>
+      <node ref="C7" pin="2"/>
+      <node ref="S1" pin="S2"/>
+      <node ref="C6" pin="1"/>
+    </net>
+    <net code="4" name="Net-(IC2-Pad1)">
+      <node ref="R15" pin="2"/>
+      <node ref="R14" pin="1"/>
+      <node ref="IC2" pin="1"/>
+    </net>
+    <net code="5" name="Net-(IC2-Pad2)">
+      <node ref="R14" pin="2"/>
+      <node ref="R12" pin="1"/>
+      <node ref="IC2" pin="2"/>
+    </net>
+    <net code="6" name="/Rskin_4">
+      <node ref="R16" pin="1"/>
+      <node ref="J4" pin="1"/>
+      <node ref="R18" pin="2"/>
+    </net>
+    <net code="7" name="Net-(IC2-Pad5)">
+      <node ref="IC2" pin="5"/>
+      <node ref="R16" pin="2"/>
+    </net>
+    <net code="8" name="/PWM_4">
+      <node ref="R18" pin="1"/>
+      <node ref="U1" pin="8"/>
+      <node ref="C7" pin="1"/>
+    </net>
+    <net code="9" name="/Rskin_3">
+      <node ref="R11" pin="1"/>
+      <node ref="J3" pin="1"/>
+      <node ref="R13" pin="2"/>
+    </net>
+    <net code="10" name="Net-(IC2-Pad3)">
+      <node ref="IC2" pin="3"/>
+      <node ref="R13" pin="1"/>
+    </net>
+    <net code="11" name="Net-(IC2-Pad6)">
+      <node ref="IC2" pin="6"/>
+      <node ref="R17" pin="1"/>
+      <node ref="R19" pin="2"/>
+    </net>
+    <net code="12" name="/PWM_3">
+      <node ref="U1" pin="9"/>
+      <node ref="C5" pin="1"/>
+      <node ref="R11" pin="2"/>
+    </net>
+    <net code="13" name="Net-(J5-Pad1)">
+      <node ref="S1" pin="3"/>
+      <node ref="J5" pin="1"/>
+    </net>
+    <net code="14" name="Net-(S1-Pad1)">
+      <node ref="S1" pin="1"/>
+    </net>
+    <net code="15" name="/A4">
+      <node ref="C8" pin="2"/>
+      <node ref="R20" pin="1"/>
+      <node ref="U1" pin="5"/>
+    </net>
+    <net code="16" name="Net-(U1-Pad6)">
+      <node ref="U1" pin="6"/>
+    </net>
+    <net code="17" name="Net-(D1-Pad2)">
+      <node ref="R21" pin="2"/>
+      <node ref="D1" pin="2"/>
+    </net>
+    <net code="18" name="/VIN">
+      <node ref="U1" pin="15"/>
+      <node ref="R21" pin="1"/>
+      <node ref="S1" pin="2"/>
+    </net>
+    <net code="19" name="Net-(IC2-Pad7)">
+      <node ref="R19" pin="1"/>
+      <node ref="R20" pin="2"/>
+      <node ref="IC2" pin="7"/>
+    </net>
+    <net code="20" name="Net-(IC1-Pad1)">
+      <node ref="R4" pin="1"/>
+      <node ref="R5" pin="2"/>
+      <node ref="IC1" pin="1"/>
+    </net>
+    <net code="21" name="/A1">
+      <node ref="U1" pin="2"/>
+      <node ref="C2" pin="2"/>
+      <node ref="R5" pin="1"/>
+    </net>
+    <net code="22" name="/Rskin_2">
+      <node ref="J2" pin="1"/>
+      <node ref="R8" pin="2"/>
+      <node ref="R6" pin="1"/>
+    </net>
+    <net code="23" name="Net-(IC1-Pad5)">
+      <node ref="R6" pin="2"/>
+      <node ref="IC1" pin="5"/>
+    </net>
+    <net code="24" name="Net-(IC1-Pad3)">
+      <node ref="IC1" pin="3"/>
+      <node ref="R3" pin="1"/>
+    </net>
+    <net code="25" name="/Rskin_1">
+      <node ref="R3" pin="2"/>
+      <node ref="J1" pin="1"/>
+      <node ref="R1" pin="1"/>
+    </net>
+    <net code="26" name="/PWM_1">
+      <node ref="R1" pin="2"/>
+      <node ref="U1" pin="11"/>
+      <node ref="C1" pin="1"/>
+    </net>
+    <net code="27" name="Net-(IC1-Pad2)">
+      <node ref="R4" pin="2"/>
+      <node ref="IC1" pin="2"/>
+      <node ref="R2" pin="1"/>
+    </net>
+    <net code="28" name="Net-(U1-Pad20)">
+      <node ref="U1" pin="20"/>
+    </net>
+    <net code="29" name="Net-(U1-Pad7)">
+      <node ref="U1" pin="7"/>
+    </net>
+    <net code="30" name="Net-(U1-Pad14)">
+      <node ref="U1" pin="14"/>
+    </net>
+    <net code="31" name="/A2">
+      <node ref="C4" pin="2"/>
+      <node ref="R10" pin="1"/>
+      <node ref="U1" pin="3"/>
+    </net>
+    <net code="32" name="Net-(U1-Pad19)">
+      <node ref="U1" pin="19"/>
+    </net>
+    <net code="33" name="Net-(U1-Pad18)">
+      <node ref="U1" pin="18"/>
+    </net>
+    <net code="34" name="Net-(U1-Pad17)">
+      <node ref="U1" pin="17"/>
+    </net>
+    <net code="35" name="/PWM_2">
+      <node ref="C3" pin="1"/>
+      <node ref="U1" pin="10"/>
+      <node ref="R8" pin="1"/>
+    </net>
+    <net code="36" name="Net-(U1-Pad1)">
+      <node ref="U1" pin="1"/>
+    </net>
+    <net code="37" name="Net-(IC1-Pad7)">
+      <node ref="IC1" pin="7"/>
+      <node ref="R10" pin="2"/>
+      <node ref="R9" pin="1"/>
+    </net>
+    <net code="38" name="Net-(IC1-Pad6)">
+      <node ref="R7" pin="1"/>
+      <node ref="IC1" pin="6"/>
+      <node ref="R9" pin="2"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,21 @@
+Circuit: * C:\Users\Master\OneDrive - UMH\INVESTIGACIÓN\Doctorado\Plantilla\Humedad\GSR\Diseño electrónico\Señal AC\Draft1.asc
+
+Direct Newton iteration for .op point succeeded.
+
+Date: Thu Feb 13 18:08:47 2025
+Total elapsed time: 0.022 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 2091
+traniter = 2088
+tranpoints = 1045
+accept = 1045
+rejected = 0
+matrix size = 4
+fillins = 0
+solver = Normal
+Matrix Compiler1: 118 bytes object code size  0.0/0.0/[0.0]
+Matrix Compiler2: 216 bytes object code size  0.0/0.0/[0.0]
+

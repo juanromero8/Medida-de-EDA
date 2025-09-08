@@ -1,0 +1,14 @@
+{
+  "Paciente": [
+    {
+      "Nombre": "jdra",
+      "Edad": "",
+      "Sexo": "",
+      "Notas": "",
+      "Duracion Test": "10",
+      "MarcaTemp": [],
+      "COM": "8",
+      "Estado": 1
+    }
+  ]
+}
